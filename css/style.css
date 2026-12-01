@@ -1,0 +1,23 @@
+body {
+  background-color: #f8faf8;
+  color: #222222;
+}
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+.card {
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+video {
+  border-radius: 10px;
+  background-color: #000000;
+}
+.li,.a {
+  margin-left: 6px;
+}
